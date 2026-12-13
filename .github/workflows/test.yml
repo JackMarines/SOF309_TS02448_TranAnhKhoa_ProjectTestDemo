@@ -1,0 +1,70 @@
+name: Mini Shop Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      group:
+        description: "Chay group TestNG: smoke hoac all"
+        required: false
+        default: "all"
+        type: choice
+        options: [all, smoke]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+
+      # Test co the Fail do bug DEV da biet (BUG-01..03) nen moi buoc dung "continue-on-error"
+      # de van thu thap va upload report.
+      - name: JUnit 5
+        run: mvn -B test -Pjunit
+        continue-on-error: true
+
+      - name: Luu report JUnit
+        run: mkdir -p reports/junit && cp -r target/surefire-reports/. reports/junit/ || true
+
+      - name: TestNG smoke
+        run: mvn -B clean test -Ptestng -Dgroups=smoke
+        continue-on-error: true
+
+      - name: Luu report smoke
+        run: mkdir -p reports/smoke && cp -r target/surefire-reports/. reports/smoke/ || true
+
+      - name: TestNG day du
+        if: ${{ github.event.inputs.group != 'smoke' }}
+        run: mvn -B clean test -Ptestng
+        continue-on-error: true
+
+      - name: Luu report TestNG
+        if: ${{ github.event.inputs.group != 'smoke' }}
+        run: mkdir -p reports/testng && cp -r target/surefire-reports/. reports/testng/ || true
+
+      - name: Selenium (Chrome headless)
+        if: ${{ github.event.inputs.group != 'smoke' }}
+        run: mvn -B clean test -Pselenium
+        continue-on-error: true
+
+      - name: Luu report Selenium
+        if: ${{ github.event.inputs.group != 'smoke' }}
+        run: |
+          mkdir -p reports/selenium
+          cp -r target/surefire-reports/. reports/selenium/ || true
+          cp -r target/extent-report/. reports/selenium/ || true
+
+      - name: Upload report len Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mini-shop-test-reports
+          path: reports/
+          if-no-files-found: warn

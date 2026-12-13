@@ -11,6 +11,13 @@
 2. **BUG-02** `products.jsp` gửi `productId`, `ProductServlet` đọc `id` → Sửa thành Thêm mới.
 3. **BUG-03** `ProductServlet.doPost` thiếu kiểm tra đăng nhập (BR-PROD-01).
 
+## Report đã lưu (trong repo)
+- JUnit: [`reports/junit/`](reports/junit/)
+- TestNG: [`reports/testng/emailable-report.html`](reports/testng/emailable-report.html), [`index.html`](reports/testng/index.html)
+- Smoke: [`reports/smoke/emailable-report.html`](reports/smoke/emailable-report.html)
+- Selenium: [`reports/selenium/selenium-report.html`](reports/selenium/selenium-report.html) + [`screenshots/`](reports/selenium/screenshots/)
+- Test Plan: [`test-plan.md`](test-plan.md) — Minh chứng AI: [`ai-evidence.md`](ai-evidence.md)
+
 ## Lệnh chạy
 ```bash
 mvn test -Pjunit

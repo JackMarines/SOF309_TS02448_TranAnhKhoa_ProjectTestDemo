@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.demo.selenium.tests.LoginSeleniumTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.369 s -- in com.demo.selenium.tests.LoginSeleniumTest

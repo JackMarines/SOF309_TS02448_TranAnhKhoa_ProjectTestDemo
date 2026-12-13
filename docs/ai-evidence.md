@@ -40,5 +40,19 @@ AI đề xuất → quyết định của sinh viên:
 | Xóa sản phẩm bằng GET (`?action=delete`) nên đổi sang POST (CSRF) | Ghi nhận khuyến nghị, không phải Fail theo BR |
 | Dùng `@ParameterizedTest` thay lặp test | Áp dụng |
 
-## 5. Ghi chú
-GitHub Actions (Y5 của Assignment) không nằm trong phạm vi README nên không thực hiện.
+## 5. Viết GitHub Actions workflow (Y5)
+**Prompt:** "Viết GitHub Actions: tự chạy test khi push/pull request, hỗ trợ chạy group smoke, upload report lên Artifacts."
+
+**File YAML:** [`.github/workflows/test.yml`](../.github/workflows/test.yml)
+
+**Giải thích AI đưa ra (đã kiểm tra lại):**
+| Phần | Ý nghĩa |
+| :--- | :--- |
+| `on: push, pull_request, workflow_dispatch` | Tự chạy khi push/PR; chạy tay được và chọn `group` = `all`/`smoke` |
+| `setup-java` Temurin 17 + `cache: maven` | Khớp `maven.compiler.target=17`, cache `~/.m2` cho nhanh |
+| JUnit → TestNG smoke → TestNG đầy đủ → Selenium | Mỗi bước dùng đúng profile pom (`-Pjunit`, `-Ptestng -Dgroups=smoke`, `-Pselenium`) |
+| Sau mỗi bước copy `target/surefire-reports` | Mỗi lần chạy ghi đè thư mục này nên phải copy ngay vào `reports/<tên>/` |
+| `upload-artifact` với `if: always()` | Upload report kể cả khi test Fail (artifact `mini-shop-test-reports`) |
+| Chrome | `ubuntu-latest` có sẵn Chrome, Selenium Manager tự tải chromedriver |
+
+**Quyết định của sinh viên:** dùng `continue-on-error: true` ở các bước test vì có 3 bug DEV đã biết (không được sửa). Nhờ đó vẫn thu thập và upload report khi có test Fail. Hệ quả: job hiển thị xanh dù có test Fail, kết quả thật xem trong report/artifact. Workflow chưa được chạy trên GitHub tại thời điểm viết.

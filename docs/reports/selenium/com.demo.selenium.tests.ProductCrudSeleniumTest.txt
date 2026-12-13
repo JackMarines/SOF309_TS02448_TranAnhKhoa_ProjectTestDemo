@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.demo.selenium.tests.ProductCrudSeleniumTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 16.70 s <<< FAILURE! -- in com.demo.selenium.tests.ProductCrudSeleniumTest
+com.demo.selenium.tests.ProductCrudSeleniumTest.updateProduct -- Time elapsed: 2.379 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Cap nhat bi bao loi (bi hieu la them moi): Ma san pham da ton tai: SP001 ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at com.demo.selenium.tests.ProductCrudSeleniumTest.updateProduct(ProductCrudSeleniumTest.java:74)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+

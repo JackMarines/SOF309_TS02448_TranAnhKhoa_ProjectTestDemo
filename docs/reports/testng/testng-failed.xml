@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MiniShop-TestNG-Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Servlet-Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.demo.testng.ProductServletTestNG">
+        <methods>
+          <include name="postWithoutLoginRedirectsToLogin"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.demo.testng.ProductServletTestNG -->
+    </classes>
+  </test> <!-- Servlet-Tests(failed) -->
+</suite> <!-- Failed suite [MiniShop-TestNG-Suite] -->

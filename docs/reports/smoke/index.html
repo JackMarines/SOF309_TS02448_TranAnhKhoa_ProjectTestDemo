@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-MiniShop_TestNG_Suite" class="navigator-link">
+              <span class="suite-name border-failed">MiniShop-TestNG-Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span>C:\Users\hero\Desktop\SOF309ProjectTestDemo\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-MiniShop_TestNG_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">5 methods, 1 failed,   4 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-MiniShop_TestNG_Suite" class="hide-methods failed suite-MiniShop_TestNG_Suite"> (hide)</a> <!-- hide-methods failed suite-MiniShop_TestNG_Suite -->
+                      <a href="#" panel-name="suite-MiniShop_TestNG_Suite" class="show-methods failed suite-MiniShop_TestNG_Suite"> (show)</a> <!-- show-methods failed suite-MiniShop_TestNG_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-MiniShop_TestNG_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-MiniShop_TestNG_Suite" title="com.demo.testng.ProductServletTestNG" class="method navigator-link" hash-for-method="postWithoutLoginRedirectsToLogin">postWithoutLoginRedirectsToLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-MiniShop_TestNG_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-MiniShop_TestNG_Suite" class="hide-methods passed suite-MiniShop_TestNG_Suite"> (hide)</a> <!-- hide-methods passed suite-MiniShop_TestNG_Suite -->
+                      <a href="#" panel-name="suite-MiniShop_TestNG_Suite" class="show-methods passed suite-MiniShop_TestNG_Suite"> (show)</a> <!-- show-methods passed suite-MiniShop_TestNG_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-MiniShop_TestNG_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-MiniShop_TestNG_Suite" title="com.demo.testng.ProductServletTestNG" class="method navigator-link" hash-for-method="getWithLoginForwardsProductList">getWithLoginForwardsProductList</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-MiniShop_TestNG_Suite" title="com.demo.testng.ProductServletTestNG" class="method navigator-link" hash-for-method="getWithoutLoginRedirectsToLogin">getWithoutLoginRedirectsToLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-MiniShop_TestNG_Suite" title="com.demo.testng.LoginServletTestNG" class="method navigator-link" hash-for-method="loginValidRedirectsToProducts">loginValidRedirectsToProducts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-MiniShop_TestNG_Suite" title="com.demo.testng.RegisterServletTestNG" class="method navigator-link" hash-for-method="registerValidRedirectsToLogin">registerValidRedirectsToLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-MiniShop_TestNG_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-MiniShop_TestNG_Suite" class="panel MiniShop_TestNG_Suite">
+          <div class="suite-MiniShop_TestNG_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.demo.testng.ProductServletTestNG</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="postWithoutLoginRedirectsToLogin">
+                  </a> <!-- postWithoutLoginRedirectsToLogin -->
+                  <span class="method-name">postWithoutLoginRedirectsToLogin</span>
+                  <div class="stack-trace">Wanted but not invoked:
+httpServletResponse.sendRedirect(&quot;/login&quot;);
+-&gt; at com.demo.testng.ProductServletTestNG.postWithoutLoginRedirectsToLogin(ProductServletTestNG.java:148)
+Actually, there were zero interactions with this mock.
+
+	at com.demo.testng.ProductServletTestNG.postWithoutLoginRedirectsToLogin(ProductServletTestNG.java:148)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-MiniShop_TestNG_Suite-class-failed -->
+          <div class="suite-MiniShop_TestNG_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.demo.testng.RegisterServletTestNG</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="registerValidRedirectsToLogin">
+                  </a> <!-- registerValidRedirectsToLogin -->
+                  <span class="method-name">registerValidRedirectsToLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-MiniShop_TestNG_Suite-class-passed -->
+          <div class="suite-MiniShop_TestNG_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.demo.testng.ProductServletTestNG</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWithLoginForwardsProductList">
+                  </a> <!-- getWithLoginForwardsProductList -->
+                  <span class="method-name">getWithLoginForwardsProductList</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWithoutLoginRedirectsToLogin">
+                  </a> <!-- getWithoutLoginRedirectsToLogin -->
+                  <span class="method-name">getWithoutLoginRedirectsToLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-MiniShop_TestNG_Suite-class-passed -->
+          <div class="suite-MiniShop_TestNG_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.demo.testng.LoginServletTestNG</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginValidRedirectsToProducts">
+                  </a> <!-- loginValidRedirectsToProducts -->
+                  <span class="method-name">loginValidRedirectsToProducts</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-MiniShop_TestNG_Suite-class-passed -->
+        </div> <!-- panel MiniShop_TestNG_Suite -->
+        <div panel-name="test-xml-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\hero\Desktop\SOF309ProjectTestDemo\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;MiniShop-TestNG-Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;groups&gt;
+    &lt;run&gt;
+      &lt;include name=&quot;smoke&quot;/&gt;
+    &lt;/run&gt;
+  &lt;/groups&gt;
+  &lt;groups&gt;
+    &lt;run&gt;
+      &lt;include name=&quot;smoke&quot;/&gt;
+    &lt;/run&gt;
+  &lt;/groups&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Servlet-Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;smoke&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;com.demo.testng.*&quot;/&gt;
+    &lt;/packages&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.demo.testng.LoginServletTestNG&quot;/&gt;
+      &lt;class name=&quot;com.demo.testng.ProductServletTestNG&quot;/&gt;
+      &lt;class name=&quot;com.demo.testng.RegisterServletTestNG&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Servlet-Tests --&gt;
+&lt;/suite&gt; &lt;!-- MiniShop-TestNG-Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for MiniShop-TestNG-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Servlet-Tests (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for MiniShop-TestNG-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWithLoginForwardsProductList</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWithoutLoginRedirectsToLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginValidRedirectsToProducts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">postWithoutLoginRedirectsToLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">registerValidRedirectsToLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWithLoginForwardsProductList</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWithoutLoginRedirectsToLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginValidRedirectsToProducts</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">postWithoutLoginRedirectsToLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">registerValidRedirectsToLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for MiniShop-TestNG-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_MiniShop_TestNG_Suite');
+function tableData_MiniShop_TestNG_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(5);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'loginValidRedirectsToProducts')
+data.setCell(0, 2, 'com.demo.testng.LoginServletTestNG')
+data.setCell(0, 3, 9);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'postWithoutLoginRedirectsToLogin')
+data.setCell(1, 2, 'com.demo.testng.ProductServletTestNG')
+data.setCell(1, 3, 6);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'getWithLoginForwardsProductList')
+data.setCell(2, 2, 'com.demo.testng.ProductServletTestNG')
+data.setCell(2, 3, 3);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'registerValidRedirectsToLogin')
+data.setCell(3, 2, 'com.demo.testng.RegisterServletTestNG')
+data.setCell(3, 3, 2);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'getWithoutLoginRedirectsToLogin')
+data.setCell(4, 2, 'com.demo.testng.ProductServletTestNG')
+data.setCell(4, 3, 0);
+window.suiteTableData['MiniShop_TestNG_Suite']= { tableData: data, tableDiv: 'times-div-MiniShop_TestNG_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 20 ms</span>
+              <div id="times-div-MiniShop_TestNG_Suite">
+              </div> <!-- times-div-MiniShop_TestNG_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for MiniShop-TestNG-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">16 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.demo.testng.RegisterServletTestNG</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">registerInvalidEmailKeepsFormValues</span>
+                <br/>
+                <span class="ignored-method-name">registerDuplicateUsernameForwardsWithError</span>
+                <br/>
+                <span class="ignored-method-name">getForwardsToRegisterPage</span>
+                <br/>
+                <span class="ignored-method-name">registerPasswordMismatchForwardsWithError</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.demo.testng.ProductServletTestNG</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">getSearchFiltersByKeyword</span>
+                <br/>
+                <span class="ignored-method-name">postInvalidPriceNumberShowsError</span>
+                <br/>
+                <span class="ignored-method-name">getDeleteMissingProductShowsError</span>
+                <br/>
+                <span class="ignored-method-name">getDeleteExistingProduct</span>
+                <br/>
+                <span class="ignored-method-name">postBusinessRuleViolationShowsError</span>
+                <br/>
+                <span class="ignored-method-name">getEditSetsEditingProduct</span>
+                <br/>
+                <span class="ignored-method-name">postCreateValidProduct</span>
+                <br/>
+                <span class="ignored-method-name">postUpdateExistingProduct</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.demo.testng.LoginServletTestNG</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">loginEmptyFieldsForwardsWithError</span>
+                <br/>
+                <span class="ignored-method-name">getWithRegisteredFlagShowsSuccessMessage</span>
+                <br/>
+                <span class="ignored-method-name">loginLockedUserForwardsWithError</span>
+                <br/>
+                <span class="ignored-method-name">loginWrongPasswordForwardsWithError</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-MiniShop_TestNG_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.demo.testng.LoginServletTestNG</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">loginValidRedirectsToProducts</span>
+                <span class="method-start">624 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.demo.testng.ProductServletTestNG</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">637 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">getWithLoginForwardsProductList</span>
+                <span class="method-start">643 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">647 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">getWithoutLoginRedirectsToLogin</span>
+                <span class="method-start">649 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">651 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">postWithoutLoginRedirectsToLogin</span>
+                <span class="method-start">652 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.demo.testng.RegisterServletTestNG</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">662 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">registerValidRedirectsToLogin</span>
+                <span class="method-start">664 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
