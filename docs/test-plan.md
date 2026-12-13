@@ -43,4 +43,4 @@ mvn test -Ptestng
 mvn test -Ptestng -Dgroups=smoke
 mvn test -Pselenium
 ```
-Kết quả từng TC: [`testcase.md`](../testcase.md). Tổng hợp bảo vệ: [`defense-summary.md`](defense-summary.md).
+Kết quả từng TC: [`testcase.md`](../testcase.md).
