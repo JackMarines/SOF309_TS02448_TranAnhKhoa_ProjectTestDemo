@@ -1,4 +1,4 @@
-# Test Plan — Mini Shop (SOF309)
+# Test Plan: Mini Shop (SOF309)
 
 ## 1. Mục tiêu
 Kiểm thử tự động ứng dụng Mini Shop (Servlet-JSP) theo `BUSINESS_RULES.md`: xác thực, phân quyền, quản lý sản phẩm, tính tiền và giảm giá. Chỉ viết test và tài liệu, không sửa `src/main/`.
@@ -18,9 +18,9 @@ Kiểm thử tự động ứng dụng Mini Shop (Servlet-JSP) theo `BUSINESS_RU
 | UI E2E | Selenium + Page Object Model | 3 luồng Register, Login, CRUD + Search; screenshot mỗi TC | Tomcat nhúng cổng 8089, Chrome headless |
 
 ## 4. Kỹ thuật thiết kế test case
-- **Phân vùng tương đương:** hợp lệ / không hợp lệ cho từng trường.
-- **Giá trị biên:** username 3/4/20/21; password 5/6/20/21; tên SP 2/3/100/101; giá 0/1/1e9/1e9+1; SL -1/0/10000/10001; giảm theo SL 4/5/9/10; ngưỡng coupon 499.999/500.000.
-- **Negative:** đầu vào rỗng/null, trùng dữ liệu, sai định dạng, chưa đăng nhập, tài khoản khóa.
+- Phân vùng tương đương: hợp lệ / không hợp lệ cho từng trường.
+- Giá trị biên: username 3/4/20/21; password 5/6/20/21; tên SP 2/3/100/101; giá 0/1/1e9/1e9+1; SL -1/0/10000/10001; giảm theo SL 4/5/9/10; ngưỡng coupon 499.999/500.000.
+- Negative: đầu vào rỗng/null, trùng dữ liệu, sai định dạng, chưa đăng nhập, tài khoản khóa.
 - Expected result lấy từ `BUSINESS_RULES.md`, không suy từ code → test phát hiện được sai lệch của DEV.
 
 ## 5. Tiêu chí hoàn thành

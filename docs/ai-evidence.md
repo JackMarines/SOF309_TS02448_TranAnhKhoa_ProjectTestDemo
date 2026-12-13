@@ -3,17 +3,17 @@
 Công cụ: Claude Code (Gen AI). Ngữ cảnh RAG: nạp `BUSINESS_RULES.md`, `README.md` và toàn bộ source `src/main/` làm context trước khi sinh test.
 
 ## 1. Thiết kế Test Case (Gen AI + RAG)
-**Prompt:** "Đọc project và file đề, thiết kế test case theo `BUSINESS_RULES.md` (phân vùng tương đương, giá trị biên, negative) cho JUnit (Service), TestNG (Servlet, group smoke), Selenium (Register/Login/CRUD). Tối thiểu 28 TC."
+**Prompt (tóm tắt ý):** "Đọc project và file đề, thiết kế test case theo `BUSINESS_RULES.md` (phân vùng tương đương, giá trị biên, negative) cho JUnit (Service), TestNG (Servlet, group smoke), Selenium (Register/Login/CRUD). Tối thiểu 28 TC."
 
 **Bản AI sinh:** danh sách TC cho 3 tầng, dùng giá trị biên username 3/4/20/21, password 5/6/20/21, tên 2/3/100/101, giá 0/1/1e9/1e9+1, số lượng -1/0/10000/10001, bulk 4/5/9/10, coupon 499.999/500.000.
 
 **Bản chỉnh sửa:**
-- Expected result lấy từ `BUSINESS_RULES.md`, **không** lấy theo hành vi code hiện tại → lộ bug `DiscountService` (ngưỡng coupon tính theo `subtotal` thay vì `afterBulk`).
+- Expected result lấy từ `BUSINESS_RULES.md`, không lấy theo hành vi code hiện tại → lộ bug `DiscountService` (ngưỡng coupon tính theo `subtotal` thay vì `afterBulk`).
 - Thêm TC `100000×5 + SALE10/VIP50K` (subtotal 500k nhưng afterBulk 475k) để bắt đúng bug đó.
 - Gộp các TC cùng phân vùng vào `@ParameterizedTest` để gọn.
 
 ## 2. Viết Page Object & Test Script
-**Prompt:** "Viết Selenium POM (`BasePage`, `LoginPage`, `RegisterPage`, `ProductPage`), test tự khởi động Tomcat, chụp screenshot và xuất Extent Report."
+**Prompt (tóm tắt ý):** "Viết Selenium POM (`BasePage`, `LoginPage`, `RegisterPage`, `ProductPage`), test tự khởi động Tomcat, chụp screenshot và xuất Extent Report."
 
 **Bản AI sinh (lần 1):** page object click rồi đọc kết quả ngay; `@BeforeMethod` TestNG không có `alwaysRun`.
 
@@ -41,11 +41,11 @@ AI đề xuất → quyết định của sinh viên:
 | Dùng `@ParameterizedTest` thay lặp test | Áp dụng |
 
 ## 5. Viết GitHub Actions workflow (Y5)
-**Prompt:** "Viết GitHub Actions: tự chạy test khi push/pull request, hỗ trợ chạy group smoke, upload report lên Artifacts."
+**Prompt (tóm tắt ý):** "Viết GitHub Actions: tự chạy test khi push/pull request, hỗ trợ chạy group smoke, upload report lên Artifacts."
 
 **File YAML:** [`.github/workflows/test.yml`](../.github/workflows/test.yml)
 
-**Giải thích AI đưa ra (đã kiểm tra lại):**
+**Giải thích của AI:**
 | Phần | Ý nghĩa |
 | :--- | :--- |
 | `on: push, pull_request, workflow_dispatch` | Tự chạy khi push/PR; chạy tay được và chọn `group` = `all`/`smoke` |
@@ -55,4 +55,4 @@ AI đề xuất → quyết định của sinh viên:
 | `upload-artifact` với `if: always()` | Upload report kể cả khi test Fail (artifact `mini-shop-test-reports`) |
 | Chrome | `ubuntu-latest` có sẵn Chrome, Selenium Manager tự tải chromedriver |
 
-**Quyết định của sinh viên:** dùng `continue-on-error: true` ở các bước test vì có 3 bug DEV đã biết (không được sửa). Nhờ đó vẫn thu thập và upload report khi có test Fail. Hệ quả: job hiển thị xanh dù có test Fail, kết quả thật xem trong report/artifact. Workflow chưa được chạy trên GitHub tại thời điểm viết.
+Quyết định của mình: dùng `continue-on-error: true` ở các bước test vì có 3 bug DEV đã biết (không được sửa). Nhờ đó vẫn thu thập và upload report khi có test Fail. Hệ quả: job hiển thị xanh dù có test Fail, kết quả thật xem trong report/artifact. Workflow chưa được chạy trên GitHub tại thời điểm viết.
