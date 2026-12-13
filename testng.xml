@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MiniShop-TestNG-Suite" verbose="1">
+    <test name="Servlet-Tests">
+        <!-- Khi chay group smoke: mvn test -Ptestng -Dgroups=smoke -->
+        <packages>
+            <package name="com.demo.testng.*"/>
+        </packages>
+    </test>
+</suite>
